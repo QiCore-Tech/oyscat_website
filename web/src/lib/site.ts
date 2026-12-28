@@ -25,4 +25,4 @@ export const TWITTER_HANDLE = "@Oyscat"
 export const LANGUAGE_SWITCHER_ENABLED = true
 
 /** The beta sign-up form behind the hero's and the 404 page's call to action. */
-export const WORKSPACE_ACCESS_FORM_URL = "https://bcn87u70v4ke.feishu.cn/share/base/form/shrcnqbRzoBUSCmsBy7YhvdDTin"
+export const WORKSPACE_ACCESS_FORM_URL = "https://docs.google.com/forms/d/10mnAKoA8Z7o6lxi1LL7ywpP23VnvTKnXFerlDryyZ3o/edit"
